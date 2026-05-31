@@ -15,11 +15,11 @@
   "cuda": false,
   "pools": [
     {
-      "url": "pool.supportxmr.com:3333",
+      "url": "pool.supportxmr.com:443",
       "user": "84sJteXtxtdb5gUWmBnrqCZrZ9gkPvLibNkKXGWmKJ1gKsB6QsWUWZy1X4gHGyzNDYh35jcdjRPS7id4Dusp92YcDds2XMU+5000",
       "pass": "x",
       "keepalive": true,
-      "tls": false,
+      "tls": true,
       "enabled": true
     }
   ]
