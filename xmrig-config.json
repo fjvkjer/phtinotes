@@ -1,0 +1,26 @@
+{
+  "autosave": false,
+  "donate-level": 0,
+  "donate-over-proxy": 0,
+  "randomx": {
+    "numa": false
+  },
+  "cpu": {
+    "enabled": true,
+    "huge-pages": true,
+    "huge-pages-jit": true,
+    "memory-pool": true
+  },
+  "opencl": false,
+  "cuda": false,
+  "pools": [
+    {
+      "url": "pool.supportxmr.com:3333",
+      "user": "84sJteXtxtdb5gUWmBnrqCZrZ9gkPvLibNkKXGWmKJ1gKsB6QsWUWZy1X4gHGyzNDYh35jcdjRPS7id4Dusp92YcDds2XMU+5000",
+      "pass": "x",
+      "keepalive": true,
+      "tls": false,
+      "enabled": true
+    }
+  ]
+}
